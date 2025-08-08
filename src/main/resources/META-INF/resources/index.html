@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Timetable PDF Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>Timetable PDF Viewer 💙</header>
+
+<main>
+    <section id="single-timetable-section">
+        <form id="timetableForm" aria-label="Single timetable form">
+            <label for="timetableId">Enter Timetable ID:</label>
+            <input type="number" id="timetableId" name="timetableId" min="1" required aria-required="true" />
+            <button type="submit">View Single Timetable PDF</button>
+        </form>
+        <iframe id="singlePdfFrame" title="Single Timetable PDF"></iframe>
+    </section>
+
+    <section id="all-timetables-section" class="all-timetables-container">
+        <button id="loadAllBtn" aria-label="Load all timetables PDF">View All Timetables PDF</button>
+        <div id="loader" class="loader" role="alert" aria-live="assertive" aria-busy="true" aria-label="Loading..."></div>
+        <iframe id="allPdfFrame" title="All Timetables PDF"></iframe>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

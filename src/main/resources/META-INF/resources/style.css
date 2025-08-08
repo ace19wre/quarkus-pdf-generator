@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #c3d8f8, #80aaff);
+    color: #07457e;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #3066be;
+    color: #f0faff;
+    padding: 1.2rem 2rem;
+    text-align: center;
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: 0.12em;
+    user-select: none;
+    box-shadow: 0 3px 8px rgba(48, 102, 190, 0.6);
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+header:hover,
+header:focus {
+    background-color: #274e85;
+}
+
+main {
+    flex: 1;
+    max-width: 1200px;
+    width: 95%;
+    margin: 2.5rem auto 3rem;
+    background: #e3eefa;
+    border-radius: 12px;
+    padding: 3rem 3rem 3rem 3rem;
+    box-shadow: 0 6px 30px rgba(48, 102, 190, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    transition: max-width 0.3s ease;
+}
+
+@media (max-width: 1320px) {
+    main {
+        max-width: 1000px;
+    }
+}
+
+@media (max-width: 1024px) {
+    main {
+        max-width: 90%;
+        padding: 2rem 2rem;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        max-width: 100%;
+        padding: 1.5rem 1.5rem;
+        gap: 1.5rem;
+    }
+}
+
+form,
+.all-timetables-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0a2647;
+    transition: color 0.3s ease;
+}
+
+input[type="number"] {
+    width: 140px;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border: 2px solid #5178c6;
+    border-radius: 10px;
+    outline-offset: 3px;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+    box-shadow: 0 0 15px #2f4b9a;
+    border-color: #2f4b9a;
+}
+
+button {
+    background: #2f4b9a;
+    border: none;
+    padding: 0.75rem 2.5rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #f0faff;
+    border-radius: 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0 6px 15px rgba(47, 75, 154, 0.65);
+    transition: background-color 0.3s ease, transform 0.25s ease;
+    min-width: 200px;
+    user-select: none;
+}
+
+button:hover,
+button:focus {
+    background-color: #17408b;
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(23, 64, 139, 0.8);
+}
+
+iframe {
+    width: 100%;
+    height: 650px;
+    border: 5px solid #2f4b9a;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(47, 75, 154, 0.55);
+    display: none;
+    transition: box-shadow 0.3s ease;
+}
+
+iframe:hover {
+    box-shadow: 0 16px 50px rgba(47, 75, 154, 0.75);
+}
+
+.loader {
+    margin: 3rem auto 0;
+    width: 110px;
+    height: 110px;
+    border: 12px solid #a6bbe8;
+    border-top: 12px solid #2f4b9a;
+    border-radius: 50%;
+    animation: spin 1.6s linear infinite;
+    display: none;
+    box-shadow: 0 0 15px #2f4b9aaa;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
